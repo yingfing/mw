@@ -1,0 +1,16 @@
+{
+  "name": "mc-ai-agent",
+  "version": "1.0.0",
+  "description": "Mineflayer AI agent with runtime self-written skill library (Voyager-style)",
+  "main": "src/bot.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/bot.js"
+  },
+  "dependencies": {
+    "mineflayer": "^4.20.0",
+    "mineflayer-pathfinder": "^2.4.5",
+    "mineflayer-collectblock": "^1.4.1",
+    "mineflayer-tool": "^1.2.0"
+  }
+}
